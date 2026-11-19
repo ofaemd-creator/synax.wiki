@@ -1,32 +1,60 @@
-# 🧬 SYNAX (`v1.0.0`) Official Wiki
+<div align="center">
 
-Welcome to the official **SYNAX (`v1.0.0`)** documentation and technical wiki.
+<img src="https://raw.githubusercontent.com/ofaemd-creator/synax/main/assets/studio/synax-master-logo.jpg" alt="SYNAX Master Logo v6.0" width="160" style="border-radius: 26px;" />
 
-SYNAX (`.sx`) is a verified neuro-symbolic kernel programming language, multi-target silicon compiler (`C11`, `ARM64 NEON`, `x86_64 AVX2`, `LLVM IR`, `Q16.16 MCU`), and autonomous software engineering workbench (`SYNAX Studio IDE` & `./synax code`).
+# 🚀 SYNAX-OMNI v6.0 Dokümantasyon & Teknik Wiki
+### **Kapsamlı Yapay Zeka Aracı, Süper-LLM, 3D Pixar-Tycoon Ajan Ofisi & Formal Biyomedikal Derleyici Ekosistemi**
+**Geliştirici & Baş Mimar:** Dr. Ömer Faruk Aydın (`@ofaemd-creator`)
+
+[![Web Platform](https://img.shields.io/badge/Canlı_Platform-synaxcode.com-f59e0b?style=for-the-badge)](https://synaxcode.com)
+[![Akademik Portal](https://img.shields.io/badge/Akademik_Portal-synaxcode.org-10b981?style=for-the-badge)](https://synaxcode.org)
+[![Masaüstü Uygulaması](https://img.shields.io/badge/Masaüstü-SYNAX_Studio.app-a855f7?style=for-the-badge)](https://github.com/ofaemd-creator/synax-agent-office/releases/latest)
+
+</div>
 
 ---
 
-## 📚 Wiki Contents
+## 🌟 SYNAX Nedir?
 
-1. **[SYNAX 1.0 Language Reference](Language-Reference-v1.0)** — Canonical `.sx` syntax, `select()` branchless mux, `fma()`, multi-`let` bindings, dendritic reductions, and `safety` blocks.
-2. **[E-Graph Equality Saturation & Formal Interval Prover](E-Graph-and-Formal-Prover)** — Non-destructive equivalence graph saturation (`src/synax/egraph.py`) and static IEEE-754 interval abstract interpretation (`src/synax/formal_prover.py`).
-3. **[SYNAX Studio IDE & Autonomous Coding Agent](Autonomous-Coding-Agent)** — Running `./synax studio` (`/Applications/SYNAX Studio.app`), VS Code Full-Screen Studio mode, and the `./synax code` tool-calling agent (`src/synax/agent.py`).
-4. **[Universal AI Plugin Ecosystem (Claude, Codex, Antigravity, Cursor)](Plugin-Ecosystem-Claude-Codex-Antigravity)** — Using SYNAX inside Claude Code, OpenAI Codex CLI, Google Antigravity, Cursor IDE, and OpenCode via MCP and native skills.
+**SYNAX**, Dr. Ömer Faruk Aydın tarafından geliştirilen çok boyutlu, egemen bir yapay zeka ve mühendislik platformudur. Proje 4 ana ayaktan oluşur:
+
+1. **SYNAX-OMNI v6.0 Süper-LLM:** Her türlü genel, klinik, yazılımsal ve matematiksel soruyu anlayan; **NCBI PubMed `efetch` tam makale özetleri**, **Wikipedia TR/EN**, **CrossRef DOI** ve **DuckDuckGo** ile anlık gerçek bilgi toplayan, **Python Code Interpreter sandbox** çalıştıran ve **Claude Canvas Artifacts** üreten otonom ReAct motoru.
+2. **3D Pixar-Tycoon Ajan Ofisi:** 60 FPS WebGL/Canvas izometrik sahnede çalışan 8 uzman karakter (**SYNAX-LLM, Prof. Scholar, Dr. Biostat, Dr. Lyapunov, Master E-Graph, Capt. Shield, Agent Vault, Chief Silicon**).
+3. **SYNAX (.sx) Derleyicisi:** Otonom biyomedikal cihazlarda sıfır-sapmalı (`V_{k+1} < V_k`) öz-kalibrasyon sağlayan, E-Graph eşitlik doygunluğu ve IEEE-754 0-ULP formal aralık kanıtlaması yapan 5-hedefli (ARM64 NEON, AVX2, LLVM IR, C99, Q16.16 MCU) donanım derleyicisi.
+4. **Çoklu Platform Entegrasyonu:** Web (`synaxcode.com`), macOS Bağımsız Masaüstü Uygulaması (`SYNAX Studio.app`), VS Code/Cursor/Windsurf/Antigravity eklentisi (`.vsix`) ve Telegram Ajan Botu (`@synax_compiler_bot`).
 
 ---
 
-## ⚡ Quick Start
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ofaemd-creator/synax/main/assets/studio/synax-pixar-tycoon-office.jpg" alt="SYNAX 3D Pixar-Tycoon Office" width="100%" />
+</div>
+
+---
+
+## 📑 Wiki Bölümleri & Hızlı Erişim
+
+| Bölüm | Konu | İlgili Sayfa |
+|---|---|---|
+| **1. Süper-LLM & ReAct** | Groq LPU (Qwen-3.8 27B / GPT-OSS 120B), Canlı RAG ve Claude Canvas | [[SYNAX-OMNI-Super-LLM-Architecture]] |
+| **2. 3D Pixar Ofisi** | İzometrik motor, 60 FPS kamera takibi, XP/küre ekonomisi | [[Pixar-Tycoon-3D-Agent-Office]] |
+| **3. 8 Uzman Ajan** | Karakter profilleri, görev matrisi, prompt şablonları | [[Eight-Specialist-Agents]] |
+| **4. SYNAX (.sx) Dili** | Gramer, tensör tipleri, `safety` blokları ve `intent` yapısı | [[Language-Reference-v1.0]] |
+| **5. E-Graph & 0-ULP** | Cebirsel doygunluk, aralık analizi, IEEE-754 bağışıklık | [[E-Graph-and-Formal-Prover]] |
+| **6. 5-Çipli Donanım** | ARM64 NEON, AVX2, LLVM IR, C99, Q16.16 MCU sentezi | [[Multi-Silicon-Synthesis]] |
+| **7. Biyomedikal Lyapunov** | EKG, IBP, SpO2 sıfır-sapma öz-kalibrasyon teorisi | [[Biomedical-Autocal-Lyapunov]] |
+| **8. PRISMA & Meta-Analiz** | PubMed entegrasyonu, Hedges g, Forest Plot, PICO | [[Academic-PRISMA-MetaAnalysis]] |
+| **9. Token Shield & Vault** | -%88.4 token sıkıştırma, <180 token SHA-256 kapsülü | [[Token-Shield-Context-Vault]] |
+| **10. Kurulum & IDE** | Masaüstü app, VS Code eklentisi, terminal ajanları | [[IDE-Extensions-and-Apps]] |
+| **11. API & BYOK** | Kendi API anahtarını bağlama, `api.php` mimarisi | [[API-and-BYOK-Guide]] |
+
+---
+
+## ⚡ Hızlı Kurulum
 
 ```bash
-# 1. Check & formally verify a .sx kernel
-./synax check examples/synax_v1_showcase.sx
+# macOS & Linux Masaüstü Uygulaması + 8 Ajan Kurulumu:
+curl -fsSL https://raw.githubusercontent.com/ofaemd-creator/synax-agent-office/main/install-desktop.sh | bash
 
-# 2. Compile & execute with 19-suite IEEE-754 0-ULP verification
-./synax run examples/synax_v1_showcase.sx
-
-# 3. Launch SYNAX Studio IDE (Standalone Application)
-./synax studio
-
-# 4. Launch Autonomous Coding Agent
-./synax code
+# Windows PowerShell Kurulumu:
+irm https://raw.githubusercontent.com/ofaemd-creator/synax-agent-office/main/install-desktop.ps1 | iex
 ```
